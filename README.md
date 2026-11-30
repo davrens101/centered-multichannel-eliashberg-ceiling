@@ -1,3 +1,7 @@
+Maintained by Davis Rens (author). Originally published as SuperMatics-Inc/centered-multichannel-eliashberg-ceiling; archived copy with full history. Licence unchanged.
+
+Zenodo: <https://doi.org/10.5281/zenodo.24410276>
+
 # Centered multichannel Eliashberg branches: a sqrt(341/250)/(2 pi) moment-norm ceiling
 Research record: [Centered multichannel Eliashberg branches: a √(341/250)/(2π) moment-norm ceiling](https://supermatics.io/research/centered-multichannel-eliashberg-ceiling).
 

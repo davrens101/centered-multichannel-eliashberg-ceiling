@@ -7,18 +7,18 @@ license: Apache-2.0
 authors:
   - family-names: Rens
     given-names: Davis
-    affiliation: SuperMatics Inc.
+    affiliation: SuperMatics (acquired 2026)
     orcid: 'https://orcid.org/0000-0001-5839-5197'
 doi: 10.5281/zenodo.24410275
-url: https://supermatics.io/research/centered-multichannel-eliashberg-ceiling
-repository-code: 'https://github.com/SuperMatics-Inc/centered-multichannel-eliashberg-ceiling'
+url: https://doi.org/10.5281/zenodo.24410276
+repository-code: 'https://github.com/davrens101/centered-multichannel-eliashberg-ceiling'
 preferred-citation:
   type: article
   title: 'Centered multichannel Eliashberg branches: a sqrt(341/250)/(2 pi) moment-norm ceiling'
   authors:
     - family-names: Rens
       given-names: Davis
-      affiliation: SuperMatics Inc.
+      affiliation: SuperMatics (acquired 2026)
       orcid: 'https://orcid.org/0000-0001-5839-5197'
   doi: 10.5281/zenodo.24410276
   year: 2026

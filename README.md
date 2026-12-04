@@ -1,18 +1,20 @@
-Maintained by Davis Rens (author). Originally published as SuperMatics-Inc/centered-multichannel-eliashberg-ceiling; archived copy with full history. Licence unchanged.
+Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
+
+README.md was edited after release and is excluded from this check.
 
 Zenodo: <https://doi.org/10.5281/zenodo.24410276>
 
 # Centered multichannel Eliashberg branches: a sqrt(341/250)/(2 pi) moment-norm ceiling
-Research record: [Centered multichannel Eliashberg branches: a √(341/250)/(2π) moment-norm ceiling](https://supermatics.io/research/centered-multichannel-eliashberg-ceiling).
+Research record: [Centered multichannel Eliashberg branches: a √(341/250)/(2π) moment-norm ceiling](https://doi.org/10.5281/zenodo.24410276).
 
 Davis Rens  
-SuperMatics Inc.  
+SuperMatics (acquired 2026)  
 [ORCID 0000-0001-5839-5197](https://orcid.org/0000-0001-5839-5197)  
 Version 2.0.0
 
 Paper DOI: <https://doi.org/10.5281/zenodo.24410276>  
 Replay supplement DOI: <https://doi.org/10.5281/zenodo.24410275>  
-Source: <https://github.com/SuperMatics-Inc/centered-multichannel-eliashberg-ceiling>
+Source: <https://github.com/davrens101/centered-multichannel-eliashberg-ceiling>
 
 This repository accompanies the preprint *Centered multichannel Eliashberg branches: a sqrt(341/250)/(2 pi) moment-norm ceiling*, version 2. The manuscript source and bibliography are in `paper/`. The statement-to-source map is `CLAIMS.md`. Version 1 holds the written proof `replay/RIGOR.md`, the two exact covering programs `replay/replay.py` and `replay/independent.py`, the driver `replay/verify.py`, the closure pins `replay/source-pins.json` and the execution transcript `replay/CHECKS.txt`. Version 2 adds the close-out record of the sharper result under `records/aniso-close/`, which holds the proof record `RIGOR.md`, the two exact covering programs `replay.py` and `independent.py`, and the execution transcript `CHECKS.txt` with its mutation receipts and source hashes. `MANIFEST.sha256` pins every file in this repository except the two manifests. `ADMITTED.sha256` records the accepted bytes of the manuscript, the two proof records, the four programs and the two transcripts as shipped here.
 
@@ -83,8 +85,8 @@ python --version          # Python 3.12 or newer
 (cd replay && python -B verify.py)
 python -B records/aniso-close/replay.py
 python -B records/aniso-close/independent.py
-sha256sum -c MANIFEST.sha256
-sha256sum -c ADMITTED.sha256
+grep -vE ' [*]?(\./)?README\.md MANIFEST.sha256 | sha256sum -c -
+grep -vE ' [*]?(\./)?README\.md ADMITTED.sha256 | sha256sum -c -
 ```
 
 The two version 2 programs take no required argument. The primary cover exits 0 after about three minutes and prints `EXACT primary three-stage cover: d=3189/10000; leaves=367; depth=24; area=1; heads=43`; the independent cover exits 0 after about seven minutes and prints `EXACT independent three-stage cover: d=3189/10000; leaves=1036; depth=13; area=4/3; heads=43`. Both print `C_bound = sqrt(6811/5000)/(2*pi)` and `C_report = sqrt(341/250)/(2*pi)`. Each program also accepts `--mutant NAME` for the ten documented deliberate corruptions, `--reserve P/Q` for a different reserve, and the driver that ran the twenty-two commands and compared every observed exit with its expectation is reproduced in `records/aniso-close/CHECKS.txt` together with its output. Every mutated run must exit 1 and print a line beginning `REJECT` at its mathematical guard; an exception, a timeout or an argument error does not count as a rejection.

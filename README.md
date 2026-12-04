@@ -1,6 +1,6 @@
 Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
 
-README.md and CITATION.cff were edited after release and are excluded from this check.
+Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
 
 Zenodo: <https://doi.org/10.5281/zenodo.24410276>
 
@@ -85,8 +85,8 @@ python --version          # Python 3.12 or newer
 (cd replay && python -B verify.py)
 python -B records/aniso-close/replay.py
 python -B records/aniso-close/independent.py
-grep -vE ' [*]?(\./)?(README\.md|CITATION\.cff)$' MANIFEST.sha256 | sha256sum -c -
-grep -vE ' [*]?(\./)?(README\.md|CITATION\.cff)$' ADMITTED.sha256 | sha256sum -c -
+grep -vE ' [*]?(\./)?(README\.md|CITATION\.cff|\.github/workflows/ci\.yml)$' MANIFEST.sha256 | sha256sum -c -
+grep -vE ' [*]?(\./)?(README\.md|CITATION\.cff|\.github/workflows/ci\.yml)$' ADMITTED.sha256 | sha256sum -c -
 ```
 
 The two version 2 programs take no required argument. The primary cover exits 0 after about three minutes and prints `EXACT primary three-stage cover: d=3189/10000; leaves=367; depth=24; area=1; heads=43`; the independent cover exits 0 after about seven minutes and prints `EXACT independent three-stage cover: d=3189/10000; leaves=1036; depth=13; area=4/3; heads=43`. Both print `C_bound = sqrt(6811/5000)/(2*pi)` and `C_report = sqrt(341/250)/(2*pi)`. Each program also accepts `--mutant NAME` for the ten documented deliberate corruptions, `--reserve P/Q` for a different reserve, and the driver that ran the twenty-two commands and compared every observed exit with its expectation is reproduced in `records/aniso-close/CHECKS.txt` together with its output. Every mutated run must exit 1 and print a line beginning `REJECT` at its mathematical guard; an exception, a timeout or an argument error does not count as a rejection.

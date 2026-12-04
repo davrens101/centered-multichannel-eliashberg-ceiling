@@ -1,10 +1,11 @@
-Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
-
-Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
-
-Zenodo: <https://doi.org/10.5281/zenodo.24410276>
-
 # Centered multichannel Eliashberg branches: a sqrt(341/250)/(2 pi) moment-norm ceiling
+
+Verify the rational covering used to bound centered multichannel Eliashberg pairing onset.
+
+**Preprint, sole author: Davis Rens.**
+
+Quick check (see dependencies below): `(cd replay && python -B verify.py)`.
+
 Research record: [Centered multichannel Eliashberg branches: a √(341/250)/(2π) moment-norm ceiling](https://doi.org/10.5281/zenodo.24410276).
 
 Davis Rens  
@@ -102,3 +103,7 @@ AI agents generated the proofs, code, and manuscript drafts under D. Rens' direc
 ## Rights
 
 The manuscript text and bibliography in `paper/` are distributed under CC-BY-4.0 through the paper record. The proof, replay code, pins and transcripts in this repository are distributed under Apache-2.0. The paper's license does not change the software license.
+
+AI agents drafted code, proofs and manuscripts under my review; disclosed in each paper.
+
+Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
